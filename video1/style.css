@@ -1,0 +1,235 @@
+html {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  /*font-size: 8px;
+  /*font-family: "Inter", sans-serif;*/
+  font-style: normal;
+  font-weight: 400;
+  /*color: #403f3d;*/
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0 auto;
+  background-color: #e1d4c9;
+}
+
+.container {
+    /*max-width: 1350px;*/
+    margin: 0 auto;
+    padding: 10px;
+    background-color: burlywood;
+    position: relative;
+    width: 100%;
+    height: 100vh; /* Высота на весь экран */
+    height: 100dvh; /* Учитывает адресную строку на мобильных */
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.title {
+    position: absolute;
+    top: 100px;
+    font-size: 8px;
+    /*left: 820px;*/
+    margin: 0 auto;
+    color: transparent;
+    z-index: 10;
+    letter-spacing: 0.08em;
+    transition: 0.4s ease;
+}
+
+.title.show {
+    color: rgba(49, 49, 49, 0.9);
+}
+
+.title.active {
+    color: rgba(49, 49, 49, 1);
+    font-size: 28px;
+    top: 250px;
+}
+
+div.video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  filter: brightness(130%) contrast(80%) saturate(85%);
+}
+
+#video {
+  /*width: 100%;*/
+  /*height: 100%;*/
+  margin: auto;
+  height: 860px;
+  object-fit: cover; /* Заполняет весь экран без черных полос и искажений */
+  display: block;
+}
+
+.allocation {
+  position: relative;
+  margin: auto;
+  border: 2px red solid;
+  width: 484px;
+  height: 860px;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.fragment1 {
+    width: 18px;
+    height: 12px;
+    border-radius: 50%;
+    /*border: 2px green solid;*/
+    position: absolute;
+    top: 253px;
+    left: 225px;
+    transform: rotate(-10deg);
+}
+
+.fragment2 {
+    width: 26px;
+    height: 12px;
+    border-radius: 50%;
+    /*border: 2px green solid;*/
+    position: absolute;
+    top: 328px;
+    left: 78px;
+    transform: rotate(-18deg);
+}
+
+.fragment3,
+.fragment4,
+.fragment5,
+.fragment7 {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    /*border: 2px green solid;*/
+    position: absolute;
+}
+
+.fragment3 {
+    top: 349px;
+    left: 168px;
+}
+
+.fragment5 {
+    top: 440px;
+    left: 143px;
+}
+
+.fragment4 {
+    top: 366px;
+    left: 224px;
+}
+
+.fragment6 {
+    width: 18px;
+    height: 12px;
+    border-radius: 50%;
+    /*border: 2px green solid;*/
+    position: absolute;
+    top: 384px;
+    left: 326px;
+    transform: rotate(-18deg);
+}
+
+.fragment7 {
+    top: 540px;
+    left: 148px;
+}
+.fragment8 {
+    width: 48px;
+    height: 12px;
+    border-radius: 5px;
+    /*border: 2px green solid;*/
+    position: absolute;
+    top: 606px;
+    left: 285px;
+    transform: rotate(-18deg);
+}
+
+.frag.active {
+  box-shadow: 
+    0 0 15px rgba(226, 201, 59, 0.8), /* Внутреннее яркое свечение */
+    0 0 20px rgba(216, 204, 94, 0.616),
+    inset 2px 3px 6px rgba(216, 204, 94, 0.616);
+    /*inset 1px 1px rgba(255, 215, 0, 0.8), /* Внутреннее яркое свечение */
+    /*0 0 20px rgba(255, 215, 0, 0.4);*/
+}
+
+.active {
+    transition: 0.3s ease;
+}
+
+.frag.anim {
+    transition: 0.9s ease;
+    transform: rotate(0deg); 
+}
+
+.fragment1.anim {
+    top: 59px;
+    left: 131px;
+}
+
+.fragment2.anim {
+    top: 59px;
+    left: 173px;
+}
+
+.fragment3.anim {
+    top: 59px;
+    left: 205px;
+}
+
+.fragment4.anim {
+    top: 59px;
+    left: 217px;
+}
+
+.fragment5.anim {
+    top: 59px;
+    left: 228px;
+}
+
+.fragment6.anim {
+    top: 59px;
+    left: 242px;
+}
+
+.fragment7.anim {
+    top: 59px;
+    left: 262px;
+}
+
+.fragment8.anim {
+    width: 60px;
+    height: 10px;
+    top: 59px;
+    left: 283px;
+}
+
+/*.lit {
+    width: 4px;
+    height: 4px;
+}*/
+
+/*.frag.active .lit {
+    background-color: #403f3d;;
+}
+
+.frag.anim .lit {
+    background-color: transparent;
+}*/
