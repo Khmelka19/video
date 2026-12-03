@@ -1,6 +1,7 @@
 const video = document.querySelector('#video');
 const title = document.querySelector('.title');
 const highlights = document.querySelectorAll('.frag');
+const hide = document.querySelector('.hide');
 
 //video.addEventListener('ended', () => {
     
@@ -16,7 +17,9 @@ const highlights = document.querySelectorAll('.frag');
             title.classList.add('show');
         }, 19800);
         setTimeout(() => {
+            hide.classList.add('on');
             title.classList.add('active');
+            element.classList.remove('active');
         }, 21200);
     });
 /*});*/
