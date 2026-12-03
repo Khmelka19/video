@@ -20,6 +20,6 @@ const hide = document.querySelector('.hide');
             hide.classList.add('on');
             title.classList.add('active');
             element.classList.remove('active');
-        }, 21200);
+        }, 20500);
     });
 /*});*/
